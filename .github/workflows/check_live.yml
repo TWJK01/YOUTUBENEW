@@ -2,8 +2,13 @@ name: Check YouTube Live Streams
 
 on:
   schedule:
-    # 每5小時執行一次
-    - cron: '0 */5 * * *'
+    # GitHub Actions cron 使用 UTC；以下換算為台灣時間 (UTC+8)
+    # 台灣時間 00:00，使用 YOUTUBE_API_KEY_1
+    - cron: '0 16 * * *'
+    # 台灣時間 09:00，使用 YOUTUBE_API_KEY_2
+    - cron: '0 1 * * *'
+    # 台灣時間 16:00，使用 YOUTUBE_API_KEY_3
+    - cron: '0 8 * * *'
   workflow_dispatch:
 
 jobs:
@@ -23,9 +28,48 @@ jobs:
         run: |
           pip install requests
 
-      - name: Run live stream checker
+      - name: Select YouTube API key by schedule
         env:
-          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          SCHEDULE: ${{ github.event.schedule }}
+          YOUTUBE_API_KEY_1: ${{ secrets.YOUTUBE_API_KEY_1 }}
+          YOUTUBE_API_KEY_2: ${{ secrets.YOUTUBE_API_KEY_2 }}
+          YOUTUBE_API_KEY_3: ${{ secrets.YOUTUBE_API_KEY_3 }}
+          FALLBACK_YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          case "$SCHEDULE" in
+            "0 16 * * *")
+              selected_key="$YOUTUBE_API_KEY_1"
+              slot="台灣時間 00:00 / YOUTUBE_API_KEY_1"
+              ;;
+            "0 1 * * *")
+              selected_key="$YOUTUBE_API_KEY_2"
+              slot="台灣時間 09:00 / YOUTUBE_API_KEY_2"
+              ;;
+            "0 8 * * *")
+              selected_key="$YOUTUBE_API_KEY_3"
+              slot="台灣時間 16:00 / YOUTUBE_API_KEY_3"
+              ;;
+            *)
+              selected_key="$YOUTUBE_API_KEY_1"
+              slot="手動執行 / YOUTUBE_API_KEY_1"
+              ;;
+          esac
+
+          if [ -z "$selected_key" ]; then
+            selected_key="$FALLBACK_YOUTUBE_API_KEY"
+            echo "指定的 secret 尚未設定，暫時使用 YOUTUBE_API_KEY。"
+          fi
+
+          if [ -z "$selected_key" ]; then
+            echo "::error::尚未設定可用的 YouTube API key secret。"
+            exit 1
+          fi
+
+          echo "::add-mask::$selected_key"
+          echo "YOUTUBE_API_KEY=$selected_key" >> "$GITHUB_ENV"
+          echo "本次使用：$slot"
+
+      - name: Run live stream checker
         run: |
           python check_live.py
 
