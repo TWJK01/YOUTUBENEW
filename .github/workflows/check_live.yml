@@ -10,6 +10,17 @@ on:
     # 台灣時間 16:07，使用 YOUTUBE_API_KEY_3
     - cron: '7 8 * * *'
   workflow_dispatch:
+    inputs:
+      key_slot:
+        description: '手動觸發時使用第幾組 API key（4 為備用）'
+        required: false
+        default: '1'
+        type: choice
+        options:
+          - '1'
+          - '2'
+          - '3'
+          - '4'
 
 jobs:
   check_live:
@@ -31,9 +42,11 @@ jobs:
       - name: Select YouTube API key by schedule
         env:
           SCHEDULE: ${{ github.event.schedule }}
+          KEY_SLOT: ${{ inputs.key_slot }}
           YOUTUBE_API_KEY_1: ${{ secrets.YOUTUBE_API_KEY_1 }}
           YOUTUBE_API_KEY_2: ${{ secrets.YOUTUBE_API_KEY_2 }}
           YOUTUBE_API_KEY_3: ${{ secrets.YOUTUBE_API_KEY_3 }}
+          YOUTUBE_API_KEY_4: ${{ secrets.YOUTUBE_API_KEY_4 }}
           FALLBACK_YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: |
           case "$SCHEDULE" in
@@ -50,8 +63,24 @@ jobs:
               slot="台灣時間 16:07 / YOUTUBE_API_KEY_3"
               ;;
             *)
-              selected_key="$YOUTUBE_API_KEY_1"
-              slot="手動執行 / YOUTUBE_API_KEY_1"
+              case "$KEY_SLOT" in
+                "2")
+                  selected_key="$YOUTUBE_API_KEY_2"
+                  slot="手動執行 / YOUTUBE_API_KEY_2"
+                  ;;
+                "3")
+                  selected_key="$YOUTUBE_API_KEY_3"
+                  slot="手動執行 / YOUTUBE_API_KEY_3"
+                  ;;
+                "4")
+                  selected_key="$YOUTUBE_API_KEY_4"
+                  slot="手動執行 / YOUTUBE_API_KEY_4（備用）"
+                  ;;
+                *)
+                  selected_key="$YOUTUBE_API_KEY_1"
+                  slot="手動執行 / YOUTUBE_API_KEY_1"
+                  ;;
+              esac
               ;;
           esac
 
