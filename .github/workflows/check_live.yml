@@ -3,12 +3,12 @@ name: Check YouTube Live Streams
 on:
   schedule:
     # GitHub Actions cron 使用 UTC；以下換算為台灣時間 (UTC+8)
-    # 台灣時間 00:00，使用 YOUTUBE_API_KEY_1
-    - cron: '0 16 * * *'
-    # 台灣時間 09:00，使用 YOUTUBE_API_KEY_2
-    - cron: '0 1 * * *'
-    # 台灣時間 16:00，使用 YOUTUBE_API_KEY_3
-    - cron: '0 8 * * *'
+    # 台灣時間 00:07，使用 YOUTUBE_API_KEY_1
+    - cron: '7 16 * * *'
+    # 台灣時間 09:07，使用 YOUTUBE_API_KEY_2
+    - cron: '7 1 * * *'
+    # 台灣時間 16:07，使用 YOUTUBE_API_KEY_3
+    - cron: '7 8 * * *'
   workflow_dispatch:
 
 jobs:
@@ -37,17 +37,17 @@ jobs:
           FALLBACK_YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: |
           case "$SCHEDULE" in
-            "0 16 * * *")
+            "7 16 * * *")
               selected_key="$YOUTUBE_API_KEY_1"
-              slot="台灣時間 00:00 / YOUTUBE_API_KEY_1"
+              slot="台灣時間 00:07 / YOUTUBE_API_KEY_1"
               ;;
-            "0 1 * * *")
+            "7 1 * * *")
               selected_key="$YOUTUBE_API_KEY_2"
-              slot="台灣時間 09:00 / YOUTUBE_API_KEY_2"
+              slot="台灣時間 09:07 / YOUTUBE_API_KEY_2"
               ;;
-            "0 8 * * *")
+            "7 8 * * *")
               selected_key="$YOUTUBE_API_KEY_3"
-              slot="台灣時間 16:00 / YOUTUBE_API_KEY_3"
+              slot="台灣時間 16:07 / YOUTUBE_API_KEY_3"
               ;;
             *)
               selected_key="$YOUTUBE_API_KEY_1"
