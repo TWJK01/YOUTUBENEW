@@ -22,6 +22,10 @@ on:
           - '3'
           - '4'
 
+concurrency:
+  group: check-youtube-live-streams
+  cancel-in-progress: false
+
 jobs:
   check_live:
     runs-on: ubuntu-latest
