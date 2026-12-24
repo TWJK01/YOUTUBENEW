@@ -13,13 +13,26 @@
 公視台語台網路直播 |  PTS Tai-gi Live,https://www.youtube.com/watch?v=6KlRR_DGhmI
 大愛二臺HD Live 全球直播  | 現正播映：青春進行曲 (12集),https://www.youtube.com/watch?v=QDxRJP-wfeI
 大愛一臺HD Live 全球直播 | 現正播映：法華經序HD中文版 (1集),https://www.youtube.com/watch?v=pM-1ytfQhos
+<<<<<<< Updated upstream
+=======
+鏡新聞 線上看 24小時 新聞直播｜mnews Taiwan News 24H Live｜台湾のニュース24時間オンライン放送,https://www.youtube.com/watch?v=5n0y6b0Q25o
+>>>>>>> Stashed changes
 🔴東森新聞 51 頻道 24 小時直播｜Taiwan EBC 24h live news｜台湾 EBC ニュース24 時間オンライン放送｜대만 뉴스 생방송,https://www.youtube.com/watch?v=V1p33hqPrUk
 EBC 東森新聞 51 頻道 24小時線上直播｜Taiwan EBC 24h live news｜台湾 EBC ニュース24 時間オンライン放送｜대만 뉴스 생방송,https://www.youtube.com/watch?v=E0zhe2gkXBs
 【🔴LIVE 三立財經 iNEWS 】 ｜台灣財經新聞直播｜SET Finance News |ニュースオンライン生放送   @三立財經iNEWS,https://www.youtube.com/watch?v=pF507BLtbqU
 【#中天新聞不斷電直播Live】 CTI中天新聞24小時HD新聞直播 │ CTITV Taiwan News HD Live｜台湾のHDニュース放送｜ 대만 HD 뉴스 방송@中天電視CtiTv,https://www.youtube.com/watch?v=vr3XyVCR4T0
+<<<<<<< Updated upstream
 【挺中華民國萬萬歲 我+1】主播攝影棚「楚門秀」會員專屬視角 @中天電視CtiTv,https://www.youtube.com/watch?v=MZhMxKNtOnA
 【ON AIR】TVBS新聞台 24 小時直播 |Taiwan News Live|台湾TVBS NEWS世界中のニュースを24時間配信中 | 대만 TVBS뉴스 24시간 생방송,https://www.youtube.com/watch?v=2mCSYvcfhtc
 🔴LIVE： TVBS NEWS網路獨家新聞24小時直播 Taiwan News 24hr 台湾世界中のニュースを24時間配信中 대만24시간뉴스채널 55台,https://www.youtube.com/watch?v=m_dhMSvUCIc
+=======
+🔴LIVE： TVBS NEWS網路獨家新聞24小時直播 Taiwan News 24hr 台湾世界中のニュースを24時間配信中 대만24시간뉴스채널 55台,https://www.youtube.com/watch?v=m_dhMSvUCIc
+【ON AIR】TVBS新聞台 24 小時直播 |Taiwan News Live|台湾TVBS NEWS世界中のニュースを24時間配信中 | 대만 TVBS뉴스 24시간 생방송,https://www.youtube.com/watch?v=2mCSYvcfhtc
+寰宇新聞台灣台 24小時直播｜TaiwanNewsTV 24h live news｜ 台湾のニュース24時間ライブ配信中  @globalnewstw,https://www.youtube.com/watch?v=w87VGpgd90U
+🔴Live／【國際眾點】美中同意延長貿易休戰半年，直到明年7月10日；SpaceX坦承今年10月對烏克蘭「星鏈」實施限速措施  寰宇新聞台｜GlobalNewsTV 24h live news,https://www.youtube.com/watch?v=Y8eZYHy8BDc
+🔴Live／【連假運輸】耶誕連假即將開始 桃機旅運量可望再創高 直擊跑道起降 | #寰宇新聞,https://www.youtube.com/watch?v=H5Lbe3HHg5E
+寰宇新聞24小時線上直播｜GlobalNewsTV 24h live news｜ 台湾のニュース24時間ライブ配信中 ｜대만 뉴스 생방송,https://www.youtube.com/watch?v=6IquAgfvYmc
+>>>>>>> Stashed changes
 🔴Live／ 【地緣攻略】中國擬擴大限制稀土出口反制美國晶片戰；「台灣有事」沖繩明年1月大規模撤離演練｜#寰宇新聞,https://www.youtube.com/watch?v=MCou0o3QlTo
 寰宇新聞24小時線上直播｜GlobalNewsTV 24h live news｜ 台湾のニュース24時間ライブ配信中 ｜대만 뉴스 생방송,https://www.youtube.com/watch?v=6IquAgfvYmc
 🔴Live／【國際眾點】美中同意延長貿易休戰半年，直到明年7月10日；SpaceX坦承今年10月對烏克蘭「星鏈」實施限速措施  寰宇新聞台｜GlobalNewsTV 24h live news,https://www.youtube.com/watch?v=Y8eZYHy8BDc
@@ -28,8 +41,8 @@ EBC 東森新聞 51 頻道 24小時線上直播｜Taiwan EBC 24h live news｜台
 寰宇新聞台 24小時線上直播｜GlobalNewsTV 24h live news｜ 台湾のニュース24時間ライブ配信中 ｜대만 뉴스 생방송,https://www.youtube.com/watch?v=LqIMxdJiztU
 新唐人LIVE 24小時直播 @新唐人亞太電視台NTDAPTV,https://www.youtube.com/watch?v=Bhp_V7H5QoY
 「三大有線電視公司-三大一台」直播,https://www.youtube.com/watch?v=TZz5_-8CMoY
-EBC 東森財經新聞24小時線上直播｜Taiwan EBC Financial News｜台湾 EBC 金融ニュース｜대만 뉴스 생방송,https://www.youtube.com/watch?v=1I2iq41Akmo
 【看盤不中斷】EBC東森財經股市24小時直播｜Taiwan EBC Financial News 24hr Live｜台湾 EBC 金融ニュース24 時間オンライン放送｜대만 뉴스 생방송,https://www.youtube.com/watch?v=AEBeWMM1atA
+EBC 東森財經新聞24小時線上直播｜Taiwan EBC Financial News｜台湾 EBC 金融ニュース｜대만 뉴스 생방송,https://www.youtube.com/watch?v=1I2iq41Akmo
 寰宇新聞財經台 24小時線上直播｜GlobalNewsTV 24h live news｜ 台湾のニュース24時間ライブ配信中 ｜대만 뉴스 생방송,https://www.youtube.com/watch?v=yAUQQ0DhPxI
 【@投資看非凡 】 非凡財經節目新聞24小時直播｜台股盤中即時分析｜股市現場｜全球財經世界報導 @ustvbiz,https://www.youtube.com/watch?v=eA6Aczd3FZM
 【@投資看非凡  】非凡財經節目新聞24小時直播｜台股盤中即時分析｜股市現場｜全球財經世界報導 @ustv,https://www.youtube.com/watch?v=xLqt2p6Dowo
@@ -47,12 +60,12 @@ EBC 東森財經新聞24小時線上直播｜Taiwan EBC Financial News｜台湾 
 《現代嘉慶君EP1-EP60》 24H不間斷 馬拉松直播｜24hrs Non-Stop｜豬哥亮、陳亞蘭、呂雪鳳,https://www.youtube.com/watch?v=OhA_G0s9pqw
 《週末最強大》古裝劇24H不間斷 馬拉松直播｜24hrs Non-Stop｜胡瓜、陳亞蘭、歐漢聲,https://www.youtube.com/watch?v=hZG9_ju6Erc
 《天才衝衝衝完整集數1007-1019》  24H不間斷 馬拉松直播｜24hrs Non-Stop｜曾國城 徐乃麟 張文綺 徐凱希 #live,https://www.youtube.com/watch?v=0ePhPlTJbGo
+《週末最強大》古裝劇24H不間斷 馬拉松直播｜24hrs Non-Stop｜胡瓜、陳亞蘭、歐漢聲,https://www.youtube.com/watch?v=hZG9_ju6Erc
 🔴綜藝大熱門經典片段回顧！笑聲不打烊、快樂不間斷！😆｜24H不間斷直播｜24 hours Non-Stop｜吳宗憲 LULU 陳漢典｜Hot Door Night,https://www.youtube.com/watch?v=jizB2UFtsKc
 🔴【綜藝玩很大】24小時直播｜把不可能變可能！回顧精彩片段｜Mr.Player 24HR Live｜ミスター・プレイヤー｜미스터 플레이어,https://www.youtube.com/watch?v=3z9GqAqjsO8
 【LIVE】🤹‍♂️🤹‍♂️《飢餓遊戲》一次播到飽 孫協志 王仁甫 許孟哲 蔡黃汝 峮峮 林莎 邊荷律🤹‍♂️🤹‍♂️｜24小時不斷電直播｜ Hunger Games 24 Hours Live｜,https://www.youtube.com/watch?v=HOlP1Vff4Gg
 【LIVE】《飢餓遊戲》點閱人氣榜｜孫協志 王仁甫 許孟哲 蔡黃汝 峮峮 林莎 邊荷律｜完整版馬拉松直播｜ Hunger Games 24 Hours Live｜,https://www.youtube.com/watch?v=UJgN7q6jpns
 豬哥會社 Chu Ke-Liang's Return 24H馬拉松不間斷直播[客服網址：discord.gg/DNuE7AZ],https://www.youtube.com/watch?v=v8MUGB4vst8
-🔴東森綜合2台頻道 24 小時直播｜EBC Variety Shows 24h live｜台湾EBCバラエティ番組24 時間オンライン放送｜대만 버라이어티 쇼 생방송,https://www.youtube.com/watch?v=cimbpAZUjzw
 【怪奇聊天室】57怪奇物語頻道24小時線上直播｜Taiwan StrangerThings 24h live program｜精選合集,https://www.youtube.com/watch?v=5sFglcMEm7I
 《大小愛吃》經典馬拉松！明星下廚、爆笑訪談 重溫台灣綜藝黃金年代！,https://www.youtube.com/watch?v=ZwFYsUBueB0
 【非凡大探索】台中美食篇-24hr直播不間斷,https://www.youtube.com/watch?v=Xz5nXSzKQLI
@@ -63,22 +76,39 @@ BEST Street Food Compilation 2025 with Satisfying Cooking Skills,https://www.you
 
 影劇,#genre#
 🔴1999-2002戲說回憶殺！開播初期經典舊集數馬拉松｜戲說台灣｜24小時不間斷直播｜24 hours Non-Stop,https://www.youtube.com/watch?v=ZYMhLF2JT9k
+<<<<<<< Updated upstream
 👻鬼月過了，鬼故事還沒完‼️‼️膽小鬼先別走🖐️🖐️今晚繼續一起看〈#鬼話連篇〉👻👻👻精彩直播繼續開播中🔥一起回味經典，看看那些「鬼話」到底有多毛‼️｜#澎恰恰 #曾慶瑜,https://www.youtube.com/watch?v=_4jgs75w2u0
 🔴 LIVE【天上聖母媽祖】陳亞蘭經典神話鉅作！降妖伏魔、慈悲救世🔥精彩全集馬拉松,https://www.youtube.com/watch?v=IANprWnVoaM
+=======
+>>>>>>> Stashed changes
 🔴高清重現！《神機妙算劉伯溫》全集馬拉松震撼登場！(Live Streaming ),https://www.youtube.com/watch?v=sGdUaM5pJ9Y
 🔴楊麗花經典神作回歸！唐伯虎假風流真智謀，點秋香抱得美人歸｜1984《風流才子唐伯虎》,https://www.youtube.com/watch?v=cudUOkO_hbo
 歌仔戲國寶 #世紀初戀 #楊麗花 歌仔戲合輯直播❣️❣️❣️#風流才子唐伯虎 #薛平貴 #情海斷腸花 #狸貓換太子,https://www.youtube.com/watch?v=IHTSRfn_-vw
 🔴《從街頭到教授！〈流氓教授〉真實改編熱血人生⚡24小時精彩直播》⚡| TTV Time Machine,https://www.youtube.com/watch?v=I_wcGDojKlk
 🔴挑戰你的極限！精彩類戲劇一次看個夠！【#玫瑰瞳鈴眼】【#紫色蔓陀蘿】【#蝴蝶密碼】【#台灣真女人】【#台灣風雲】【#藍色蜘蛛網】|TTV Time Machine (Live Streaming ),https://www.youtube.com/watch?v=qVm9WTxK3Xc
+<<<<<<< Updated upstream
+=======
+歌仔戲國寶 #世紀初戀 #楊麗花 歌仔戲合輯直播❣️❣️❣️#風流才子唐伯虎 #薛平貴 #情海斷腸花 #狸貓換太子,https://www.youtube.com/watch?v=IHTSRfn_-vw
+🔴《從街頭到教授！〈流氓教授〉真實改編熱血人生⚡24小時精彩直播》⚡| TTV Time Machine,https://www.youtube.com/watch?v=I_wcGDojKlk
+🔴 LIVE【天上聖母媽祖】陳亞蘭經典神話鉅作！降妖伏魔、慈悲救世🔥精彩全集馬拉松,https://www.youtube.com/watch?v=IANprWnVoaM
+🔴楊麗花經典神作回歸！唐伯虎假風流真智謀，點秋香抱得美人歸｜1984《風流才子唐伯虎》,https://www.youtube.com/watch?v=cudUOkO_hbo
+👻鬼月過了，鬼故事還沒完‼️‼️膽小鬼先別走🖐️🖐️今晚繼續一起看〈#鬼話連篇〉👻👻👻精彩直播繼續開播中🔥一起回味經典，看看那些「鬼話」到底有多毛‼️｜#澎恰恰 #曾慶瑜,https://www.youtube.com/watch?v=_4jgs75w2u0
+【24H直播】《光陰的故事》全集馬拉松📺 回到自強一村🏠找回眷村歲月最純真的感動！,https://www.youtube.com/watch?v=FN_CQ2A5rPo
+>>>>>>> Stashed changes
 【🌸24H直播】十里桃林三生約，三世情緣永相隨 【三生三世十里桃花】 24小時不間斷直播 #經典戲劇看中視,https://www.youtube.com/watch?v=qZ1sr-gvc54
 【24H直播】《光陰的故事》全集馬拉松📺 回到自強一村🏠找回眷村歲月最純真的感動！,https://www.youtube.com/watch?v=FN_CQ2A5rPo
 🔴錦繡南歌 The Song of Glory⚔️｜24小時不斷電直播 24 Hours Live｜李沁 秦昊 谷嘉誠,https://www.youtube.com/watch?v=lLJdt9I2JEA
 【 #包青天 LIVE】全劇24小時不斷電 一起跟包公辦案!!｜Bao Thanh Thiên,https://www.youtube.com/watch?v=o8zhfqIIpj4
+<<<<<<< Updated upstream
 【 #台灣靈異事件 LIVE】24 小時不斷電 一起追劇來辦案,https://www.youtube.com/watch?v=6ZowCmLBcMY
+=======
+#新玫瑰瞳鈴眼‧民視戲劇馬拉松,https://www.youtube.com/watch?v=DEDdlfzNSzk
+>>>>>>> Stashed changes
 新兵日記 高清修復版全球首播 Rookies' Diary 全集‧24H馬拉松不間斷直播,https://www.youtube.com/watch?v=65bIk97v35Q
 意難忘‧24H馬拉松不間斷直播 [即時申訴、報錯網址：https://reurl.cc/3k2gaX],https://www.youtube.com/watch?v=eP5gJqD8vB8
 #台灣奇案‧民視戲劇馬拉松,https://www.youtube.com/watch?v=NyrdWXddfR4
 #特戰英雄 高清修復版全集‧24H馬拉松不間斷直播,https://www.youtube.com/watch?v=BuKS_f0hvPU
+<<<<<<< Updated upstream
 #藍色水玲瓏‧民視戲劇馬拉松,https://www.youtube.com/watch?v=K2qsju6byIg
 #我永遠愛你｜席曼寧、林煒、崔佩儀｜豪門戀情遭阻撓！真愛能否戰勝命運？｜民視戲劇馬拉松,https://www.youtube.com/watch?v=nN8BLLOI05Y
 直播中 ▶ #我的老師叫小賀‧24H馬拉松不間斷直播,https://www.youtube.com/watch?v=FOrcD6iEUso
@@ -93,16 +123,31 @@ BEST Street Food Compilation 2025 with Satisfying Cooking Skills,https://www.you
 🔴重溫杜琵CP💖諾皇粉快集合！最帥女扮男裝高甜重現！👑｜愛上哥們｜24H不間斷直播｜24hrs Non-Stop,https://www.youtube.com/watch?v=DKMaphEBoYo
 🔴【敗犬女王】女人不管到了幾歲，都要像女王一樣！從假扮男友開始｜24HR LIVE直播,https://www.youtube.com/watch?v=SxBgI8CWpCA
 🔴小資女孩第一年的社畜人生！新鮮的肝記得要下班不加班！｜柯佳嬿 邱澤 温昇豪 蔡淑臻 李沛旭 郭書瑤｜24小時不間斷直播｜三立戲劇,https://www.youtube.com/watch?v=G8CKPKEXNf4
+=======
+#廉政英雄 Justice Heroes‧民視戲劇馬拉松,https://www.youtube.com/watch?v=TXKWbIPgD_8
+#我永遠愛你｜席曼寧、林煒、崔佩儀｜豪門戀情遭阻撓！真愛能否戰勝命運？｜民視戲劇馬拉松,https://www.youtube.com/watch?v=nN8BLLOI05Y
+#藍色水玲瓏‧民視戲劇馬拉松,https://www.youtube.com/watch?v=K2qsju6byIg
+直播中 ▶ #我的老師叫小賀‧24H馬拉松不間斷直播,https://www.youtube.com/watch?v=FOrcD6iEUso
+【紀念李小龍 】Bruce Lee 電影馬拉松｜唐山大兄・精武門・猛龍過江・龍爭虎鬥｜24小時直播 | 四季線上,https://www.youtube.com/watch?v=ijG_cAH14Dw
+【親戚不計較】陪你鬥嘴鼓 | 24H不斷電馬拉松LIVE | 卓勝利 李王羅 潘麗麗 沛小嵐 | 四季線上,https://www.youtube.com/watch?v=GjXBXz5dl6E
+豬哥亮回來啦!! #豬哥亮 24H豬哥秀直播馬拉松   | 四季線上 FastTV,https://www.youtube.com/watch?v=DFqBPb7EW5g
+🔴【我的自由年代】對自由有多大的理解，就有多大的自由！初次邂逅 從城東宿舍開始｜24HR LIVE直播,https://www.youtube.com/watch?v=BmMw93cWGfI
+🔴【台灣霹靂火】誰的青春裡沒有「番仔火」？劉文聰經典台詞再起，重溫陳昭榮、張鳳書締造的八點檔收視神話｜三立娛樂 (EP1-320),https://www.youtube.com/watch?v=P6_vlmrVpLk
+🔴【天之驕女】洗嘞哈囉～連體嬰姊妹墜入愛河 她們該如何談戀愛呢？ 409集不間斷直播中！｜三立電視,https://www.youtube.com/watch?v=a6iZ0DiM9pQ
+🔴小資女孩第一年的社畜人生！新鮮的肝記得要下班不加班！｜柯佳嬿 邱澤 温昇豪 蔡淑臻 李沛旭 郭書瑤｜24小時不間斷直播｜三立戲劇,https://www.youtube.com/watch?v=G8CKPKEXNf4
+🔴重溫杜琵CP💖諾皇粉快集合！最帥女扮男裝高甜重現！👑｜愛上哥們｜24H不間斷直播｜24hrs Non-Stop,https://www.youtube.com/watch?v=DKMaphEBoYo
+🔴【敗犬女王】女人不管到了幾歲，都要像女王一樣！從假扮男友開始｜24HR LIVE直播,https://www.youtube.com/watch?v=SxBgI8CWpCA
+>>>>>>> Stashed changes
 《終極系列》24HR馬拉松直播🔥Party time!! 24 hours non-stop🔥 @KOONERETURN,https://www.youtube.com/watch?v=HKDuzWlyGts
 《終極三國｜K.O.3an Guo》24小時不間斷馬拉松直播🔥24 hours non-stop🔥 @KOONERETURN,https://www.youtube.com/watch?v=_XrgiTb4B40
 《我們不能是朋友 𝗕𝗲𝗳𝗼𝗿𝗲 𝗪𝗲 𝗚𝗲𝘁 𝗠𝗮𝗿𝗿𝗶𝗲𝗱》24小時馬拉松直播💖24hr of Before We Get Married Nonstop｜劉以豪 郭雪芙 孫其君 夏若妍 袁艾菲,https://www.youtube.com/watch?v=OyVa5xhqOAc
 《It Started With A Kiss》+《They Kiss Again》 24 hours non stop😘｜惡作劇之吻馬拉松直播｜GTV DRAMA English,https://www.youtube.com/watch?v=1ErR9tMU9b8
 【24H直播】不再心猿意馬，唯你馬首是瞻《#軍師聯盟》 @ltv_tw #龍華電視,https://www.youtube.com/watch?v=4B-_rUkVvKk
 錦繡未央｜馬拉松直播｜1-54全集線上看｜羅晉 唐嫣 吳建豪 毛曉彤 李心艾 主演,https://www.youtube.com/watch?v=MnGcjoHGesU
-🔥 經典神劇再重溫！《康熙帝國》24H 馬拉松｜智擒鰲拜、平三藩、整頓朝綱，千古一帝霸氣歸來 👑,https://www.youtube.com/watch?v=bOXkmE9TzN0
 【金庸經典-射鵰三部曲之三】倚天屠龍記LIVE爆肝直播-曾舜晞、陳鈺琪、祝緒丹、林雨申、周海媚、曹曦月、黑子、宗峰岩、楊明娜｜The Heaven Sword and the Dragon Saber,https://www.youtube.com/watch?v=W1x4qb3f6XQ
 小說惹官司竟牽出初戀！女作家重逢男主原型，愛火再度復燃－【你是遲來的歡喜-魏哲鳴、鄭合惠子】-24小時LIVE馬拉松,https://www.youtube.com/watch?v=EdyzX4-tJhk
 【甄嬛传全集 LIVE】完整版中英双语 24小时马拉松式直播  #engsub,https://www.youtube.com/watch?v=srwhuXwSoLY
+<<<<<<< Updated upstream
 24h马拉松直播🏃‍♂️三国英雄集结！权谋与忠义的较量！《三国演义》直播 带你领略英雄传奇！【CCTV电视剧直播】,https://www.youtube.com/watch?v=xKUou8u6Fgs
 24h马拉松直播🏃‍♂️【ENG SUB】《康熙王朝Kangxi Dynasty》千古一帝💥康熙帝的传奇一生【CCTV电视剧直播】,https://www.youtube.com/watch?v=8NU1mQNyfyA
 【Eng Sub】大圣归来 经典再现！86版《西游记》直播 带你感受原版魅力！🔥《西游记Journey to the West 》【全40集】【CCTV电视剧直播】,https://www.youtube.com/watch?v=lGH0j_YDf7w
@@ -388,4 +433,9 @@ KP【4K】南方澳、南天宮、第一漁港。媽祖文化 [4K] Nanfang'ao Na
 【Kinmen Live】金門麒麟山森林公園即時影像｜Kinmen Qilin Mountain Forest Park 4K Live Camera,https://www.youtube.com/watch?v=M4EJtf_iP8s
 【Kinmen Live】金門134高地即時影像｜Kinmen 134 Highland 4K Live Camera,https://www.youtube.com/watch?v=-srNHTE-Nf0
 南竿鐵堡360直播,https://www.youtube.com/watch?v=0JpPVzxCxJM
+=======
+【Eng Sub】大圣归来 经典再现！86版《西游记》直播 带你感受原版魅力！🔥《西游记Journey to the West 》【全40集】【CCTV电视剧直播】,https://www.youtube.com/watch?v=lGH0j_YDf7w
+劉若英 × 郭曉冬：城裡姑娘嫁進農村，這條路到底有多難走？🚜,https://www.youtube.com/watch?v=96KFs0Nzu1U
+💥【40集全】《西遊記 Journey to the West》齊天大聖孫悟空降妖除魔⚡⚡師徒四人歷經九九八十一難修得正果 | China Zone 流金岁月,https://www.youtube.com/watch?v=icKtNs2kUcY
+>>>>>>> Stashed changes
 
